@@ -13,5 +13,7 @@ What sets Mbc Exterminating Inc apart is our dedication to customer satisfaction
 Don’t wait until pests take over your property. Call (551) 379–7737 today and schedule your service with [Exterminator in Sparta, NJ](https://maps.app.goo.gl/5UQybZLRjrNrqU979) | Mbc Exterminating Inc your trusted local experts in pest-free living.
 
 📍 Address: 1 Main St, Sparta, NJ 07871
+
 📞 Phone: (551) 379–7737
+
 🔗 Google Business Profile:[ https://maps.app.goo.gl/5UQybZLRjrNrqU979](https://maps.app.goo.gl/5UQybZLRjrNrqU979)
